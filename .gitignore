@@ -1,0 +1,34 @@
+# 环境与密钥
+.venv/
+venv/
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 向量库（需本地用 ingest.py 构建）
+chroma_db/
+data/
+# 法律 PDF 文档（各环境自行准备，不提交）
+警务知识PDF/
+*.pdf
+
+# IDE / 系统
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
